@@ -1,0 +1,20 @@
+@media screen and (max-width: 950px) {
+    .valutas {
+        flex-direction: column;
+    }
+}
+@keyframes line_animation {
+    0% { width: 0; }
+    100% { width: 100%; }
+}
+@media screen and (max-width: 480px) {
+    .valuta {
+        width: calc(100% - 20px);
+    }
+}
+
+@media screen and (max-width: 768px) and (min-width: 481px) {
+    .container {
+        padding: 0 10px;
+    }
+}

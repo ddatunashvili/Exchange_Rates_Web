@@ -1,0 +1,7 @@
+APScheduler
+Flask
+Flask-Caching
+Flask-Cors
+Flask-Limiter
+beautifulsoup4
+requests

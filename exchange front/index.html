@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- LINKS -->
+    <link rel="stylesheet" href="Components/CSS/reset.css">
+    <link rel="stylesheet" href="Components/CSS/style.css">
+    <link rel="stylesheet" href="Components/CSS/animated_background.css">
+    <link rel="stylesheet" href="Components/CSS/media.css">
+    <link rel="stylesheet" href="Components/CSS/loader.css">
+
+    <!-- FONTS -->
+    <link rel="stylesheet" href="Components/Fonts/fonts.css">
+
+    <!-- META -->
+    <meta name="description" content="მიიღეთ რეალური დროში გადმოცემული ვალუტის კურსის ინფორმაცია CEI-სთან.">
+    <meta name="keywords" content="CEI, ვალუტის კურსი, ვალუტის გაცვლა, ვალუტის კურსის ცვლილება, მინი კურსი, ვალუტის კურსი რეალურ დროშია, ფორექსი, ვალუტის გადარიცხვა, ვალუტის გრაფიკები, კურსის კონვერტაცია">
+    
+
+    <!-- IMPORTS -->
+    <script src="https://kit.fontawesome.com/b0fc90f268.js" crossorigin="anonymous"></script>
+
+    <!-- TITLE -->
+    <title>CEI - ვალუტის კურსის ინფორმაცია</title>
+</head>
+
+<!-- Loading -->
+<script>
+    window.addEventListener('load', function () {
+        setTimeout(function() {
+            document.body.classList.remove('loading');
+        }, 2400); 
+    });
+</script>
+
+<body class="loading">
+    <!-- Loader -->
+    <div class="loader-container">
+        <div class="loader"></div>
+    </div>
+    <!-- Loader -->
+
+    <!-- Main Container -->
+    <div class="container">
+        <header class="header">
+            <div class="header_content">
+                <h1 class="main_title">სავალუტო კურსები საქართველოში</h1>
+                <div class="animated_line"></div>
+                <p class="sub_title">ყველა ბანკის ვალუტის კურსის დინამიკა ერთ სივრცეში</p>
+            </div>
+        </header>
+        
+
+        <!-- VALUTAS -->
+        <div class="valutas">
+            <div class="tibisi_bank bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/tibisi.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">თიბისი ბანკი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="tibisi_bank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                           
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="bog bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/bazis.png" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">ბაზის ბანკი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="bog_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                          
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="procredit_bank bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/procredit.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">კრისტალი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="procredit_bank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                          
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="liberty_bank bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/liberty.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">ლიბერთი ბანკი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="liberty_bank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                        
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            
+
+            <div class="qartu_bank bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/riko.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">რიკო ჯგუფი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="qartu_bank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                          
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="terabank bank">
+                <div class="valuta terabank">
+                    <img src="Assets/Images/banks/bog.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">საქართველოს ბანკი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="terabank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                         </tbody>
+                    </table>
+                </div>
+            </div>
+           
+            <!-- <div class="terabank bank">
+                <div class="valuta terabank">
+                    <img src="Assets/Images/banks/valuto.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">ვალუტო</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="terabank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </div> -->
+
+            <!-- <div class="qartu_bank bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/qartu.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">გირო კრედიტი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="qartu_bank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                           
+                        </tbody>
+                    </table>
+                </div>
+            </div> -->
+            
+            <!-- <div class="procredit_bank bank">
+                <div class="valuta">
+                    <img src="Assets/Images/banks/fin.webp" alt="bank_icon" class="bank_icon">
+                    <h3 class="valuta_title">ფინკრედიტი</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="procredit_bank_collapsed collapsed">
+                    <table class="exchange-table">
+                        <thead>
+                            <tr>
+                                <th class="bold">ვალუტა</th>
+                                <th class="bold">ყიდვა</th>
+                                <th class="bold">გაყიდვა</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                          
+                        </tbody>
+                    </table>
+                </div>
+            </div> -->
+
+
+        </div>
+    </div>
+    <script src="Script/collapse.js"></script>
+
+    <ul class="circles">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+      </ul>
+      <script>
+        // Function to fetch exchange rates data
+        function fetchExchangeRates() {
+            return fetch('http://127.0.0.1:25565/exchange-rates')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.json(); // Return the JSON parsed data
+                })
+                .catch(error => {
+                    console.error('Error fetching exchange rates:', error);
+                });
+        }
+    
+        // Function to update HTML table with exchange rates data
+        function updateExchangeRatesTable() {
+            fetchExchangeRates()
+                .then(exchangeRatesData => {
+                    const tbodys = document.querySelectorAll('.exchange-table tbody');
+            
+                    tbodys.forEach(el => {
+                        el.innerHTML = "";
+                    });
+            
+                    const banks = Object.keys(exchangeRatesData); // Get the bank names from the response object
+                    banks.forEach((bank, index) => { // Iterate over each bank
+                        const data = exchangeRatesData[bank];
+                        const tbody = tbodys[index];
+                        
+                        // Filter data to include only EUR, GBP, and USD
+                        const filteredData = Object.keys(data)
+                            .filter(currency => ['EUR', 'GBP', 'USD', "RUR"].includes(currency.toUpperCase()))
+                            .reduce((obj, key) => {
+                                obj[key] = data[key];
+                                return obj;
+                            }, {});
+                        
+                        // Iterate over each currency for the bank
+                        Object.keys(filteredData).forEach(currency => {
+                            const rate = filteredData[currency];
+                            const row = document.createElement('tr');
+                            row.innerHTML = `
+                                <td>${currency}</td>
+                                <td>${rate.buying_rate}</td>
+                                <td>${rate.selling_rate}</td>
+                            `;
+                            tbody.appendChild(row);
+                        });
+                    });
+                });
+        }
+        updateExchangeRatesTable();
+        
+        
+    </script>
+    
+    
+</body>
+</html>

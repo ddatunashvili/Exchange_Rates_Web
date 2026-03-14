@@ -1,0 +1,25 @@
+:root {
+    --background-color: #222831;
+    --text-color: #eee;
+    --content-background: rgba(255, 255, 255, 0.8);
+    --box-shadow-color: rgba(118, 171, 174, 0.8);
+}
+
+/* Dark mode */
+body.dark-mode {
+    --background-color: #000;
+    --text-color: #fff;
+    --content-background: rgba(0, 0, 0, 0.8);
+    --box-shadow-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Update other styles using these variables */
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.valuta {
+    background-color: var(--content-background);
+    box-shadow: 0 6px 30px var(--box-shadow-color);
+}
